@@ -36,8 +36,11 @@ To allow Debugger to interact with the MySQL instance, open the config.py file i
 To allow Debugger to interact with the HTTP API of Grafana, we need an API key. The API key can be generated in Grafana using the following steps:
 1. Login to Grafana
 2. Go to the sidebar and select the API Keys option as shown.
+
 ![Screenshot of API generation screen](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/API1.png)
 3. Click on the green Add API Key button, type in a name and create the key. A screen will pop up as shown. Copy the API key shown on screen.
+
 ![Screenshot of API generation screen](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/API2.png)
 4. Open config.py file in lib directory and set the value of the API_KEY variable as the API key that you copied in the previous step.
-5.
+
+5. Pending : Add instructions on how to load the trace into MySQL
