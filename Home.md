@@ -1,7 +1,7 @@
 # Welcome to the Debugger wiki!
 
 There are three sections in this Wiki to help you understand how to get the Debugger going.
-1. [Setup](https://github.com/sankalp-sangle/FlaskDebugger/wiki/Home/Setup)
+1. [Setup](https://github.com/sankalp-sangle/FlaskDebugger/wiki/Setup)
 2. [User Guide](https://github.com/sankalp-sangle/FlaskDebugger/wiki/Home/User-Guide)
 3. [Developer Guide](https://github.com/sankalp-sangle/FlaskDebugger/wiki/Home/Developer-Guide)
 
