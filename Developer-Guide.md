@@ -12,9 +12,11 @@ The major components of Debugger are mentioned in the diagram above. Let's talk 
 5. MySQL server instance - Running instance of MySQL that stores the trace data in the form of tables.
 
 ### Communication between our backend (app.py, preprocess.py) and Grafana
-Grafana has exposed an HTTP API for communicating with it [here](https://grafana.com/docs/grafana/latest/http_api/). Our backend communicates with Grafana using these HTTP endpoints to specify dashboards. Every dashboard is specified using a JSON string describing each aspect of the dashboard like panels, time windows, colours of graphs, the specific query to be sent to MySQL so as to retrieve the data and plot it. More details about this are given [here](https://grafana.com/docs/grafana/latest/http_api/dashboard/).
-Our backend uses the classes prefixed with "Grafana"(like Grafana_Panel, Grafana_Xaxis) in the core module to generate the JSON string describing the Panels and other aspects of the dashboard, and then sends this generated JSON string to Grafana via the exposed HTTP APIs.
+* Grafana has exposed an HTTP API for communicating with it [here](https://grafana.com/docs/grafana/latest/http_api/). Our backend communicates with Grafana using these HTTP endpoints to specify dashboards. 
+* Every dashboard is specified using a JSON string describing each aspect of the dashboard like panels, time windows, colours of graphs, the specific query to be sent to MySQL so as to retrieve the data and plot it. More details about this are given [here](https://grafana.com/docs/grafana/latest/http_api/dashboard/).
+* Our backend uses the classes prefixed with "Grafana"(like Grafana_Panel, Grafana_Xaxis) in the core module to generate the JSON string describing the Panels and other aspects of the dashboard, and then sends this generated JSON string to Grafana via the exposed HTTP APIs.
 
 
 ### Communication between our backend (app.py, preprocess.py) and MySQL instance
-Communication between our backend and MySQL happens through an object of the class MySQL_Manager defined in the core module. This class is a wrapper around the classes defined in mysql.connector library, a standard library for communication between a Python script and a MySQL instance.
+* Communication between our backend and MySQL happens through an object of the class MySQL_Manager defined in the core module.
+* This class is a wrapper around the classes defined in mysql.connector library, a standard library for communication between a Python script and a MySQL instance.
