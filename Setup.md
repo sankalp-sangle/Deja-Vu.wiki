@@ -5,18 +5,19 @@ Debugger is a web application made using the lightweight Flask framework and the
 Begin the setup by cloning the repository onto your machine.
 
 To set everything up, these things need to be done.
-1. Install the required Python3 libraries
+1. Install the required Python and Python3 libraries
 2. Install a Grafana instance
 3. Install a MySQL instance
 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
 5. Load trace of network into MySQL database
 
 
-### 1. Setup of Python3 libraries needed for interaction with MySQL and Grafana instances.
+### 1. Setup of Python and Python3 libraries needed for interaction with MySQL and Grafana instances.
 Open a terminal / shell session and navigate to the cloned repository.
 Type the following command to install the required libraries.
 ```console
-user@user_computer:~$ pip3 install -r requirements.txt
+user@user_computer:~$ pip install -r requirementsPython.txt
+user@user_computer:~$ pip3 install -r requirementsPython3.txt
 ```
 
 ### 2. Install a Grafana instance
@@ -25,6 +26,9 @@ Depending on your operating system, instructions for installing Grafana may vary
 Grafana opens up an instance on port 3000. Type localhost:3000 in your web browser to access Grafana. The default login credentials are "admin" for both the username and password. Once you've logged in, you can change the credentials if you so wish.
 
 ### 3. Install a MySQL instance
+Install MySQL on your machine following the steps on this [link (for Ubuntu)](https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/).
+Login as root into MySQL (following steps outlined in link).
+Create a new user as shown in the picture below taken from the link. 
 Download and install the appropriate MySQL Community server instance for your operating system from the [following link](https://dev.mysql.com/downloads/mysql/). Set up a user (default is root) on the MySQL server and note the username and password. Ensure you can login to the server using said username and password.
 
 ### 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
