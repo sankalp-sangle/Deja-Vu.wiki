@@ -9,7 +9,8 @@ To set everything up, these things need to be done.
 2. Install a Grafana instance
 3. Install a MySQL instance
 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
-5. Load trace of network into MySQL database
+5. Make change to grafana.ini to allow embedding of Grafana into the app
+6. Load trace of network into MySQL database
 
 
 ### 1. Setup of Python and Python3 libraries needed for interaction with MySQL and Grafana instances.
@@ -47,9 +48,17 @@ To allow Debugger to interact with the HTTP API of Grafana, we need an API key. 
 ![Screenshot of API generation screen](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/API2.png)
 3. Open config.py file in lib directory and set the value of the API_KEY variable as the API key that you copied in the previous step.
 
-### 5. Load the trace into MySQL
+### 5. Make change to grafana.ini to allow embedding of Grafana into the app
+grafana.ini is the configuration file used in Ubuntu for customising aspects of Grafana. This file is located at `/etc/grafana/grafana.ini`. For other operating systems, you can find the location of the file from [this link](https://grafana.com/docs/grafana/latest/installation/configuration/).
+Make the following changes to allow embedding of Grafana into an iframe in our web application.
+1. Uncomment (remove the ;) the allow_embedding line and set allow_embedding to true.
+2. Uncomment the cookie_samesite:lax line and set value of cookie_samesite to none.
+3. Save the file
+4. Restart grafana to ensure changes take effect. In Ubuntu, this can be done by executing `sudo systemctl restart grafana-server`.
+### 6. Load the trace into MySQL
 
 Open up a terminal in the repository and type in the following command to load a particular trace into MySQL
 ```console
 user@user_computer:~$ python load_records.py traces/scenarioFileName.pcap
 ```
+This loads the trace contained in the file mentioned into a database in MySQL. The name of the database is the same as the file name (without the pcap extension) the database is loaded from.
