@@ -26,25 +26,30 @@ Depending on your operating system, instructions for installing Grafana may vary
 Grafana opens up an instance on port 3000. Type localhost:3000 in your web browser to access Grafana. The default login credentials are "admin" for both the username and password. Once you've logged in, you can change the credentials if you so wish.
 
 ### 3. Install a MySQL instance
-Install MySQL on your machine following the steps on this [link (for Ubuntu)](https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/).
+Install MySQL on your machine following the steps on this [link (for Ubuntu)](https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/). If you have a different distribution, google the appropriate steps to install MySQL.
 Login as root into MySQL (following steps outlined in link).
-Create a new user as shown in the picture below taken from the link. 
-Download and install the appropriate MySQL Community server instance for your operating system from the [following link](https://dev.mysql.com/downloads/mysql/). Set up a user (default is root) on the MySQL server and note the username and password. Ensure you can login to the server using said username and password.
+Create a new user as shown in the picture below taken from the link.
+![](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/createUser.png)
+Make a note of the username (the portion before @) and the password (the portion following "IDENTIFIED BY").
 
 ### 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
 
-##### Link Debugger with MySQL
+#### Link Debugger with MySQL
 To allow Debugger to interact with the MySQL instance, open the config.py file in lib directory and set the value of the MYSQL_USER variable to your MySQL username, and the value of the MYSQL_PASSWORD variable to your MySQL password and save the file.
 
-##### Link Debugger with Grafana
+#### Link Debugger with Grafana
 To allow Debugger to interact with the HTTP API of Grafana, we need an API key. The API key can be generated in Grafana using the following steps:
-1. Login to Grafana
-2. Go to the sidebar and select the API Keys option as shown.
+1. Login to Grafana. Go to the sidebar and select the API Keys option as shown. 
 
 ![Screenshot of API generation screen](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/API1.png)
-3. Click on the green Add API Key button, type in a name and create the key. A screen will pop up as shown. Copy the API key shown on screen.
+2. Click on the green Add API Key button, type in a name and create the key. Ensure you are choosing the Role as "Admin". A screen will pop up as shown. Copy the API key shown on screen.
 
 ![Screenshot of API generation screen](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/API2.png)
-4. Open config.py file in lib directory and set the value of the API_KEY variable as the API key that you copied in the previous step.
+3. Open config.py file in lib directory and set the value of the API_KEY variable as the API key that you copied in the previous step.
 
-5. Pending : Add instructions on how to load the trace into MySQL
+### 5. Load the trace into MySQL
+
+Open up a terminal in the repository and type in the following command to load a particular trace into MySQL
+```console
+user@user_computer:~$ python load_records.py traces/scenarioFileName.pcap
+```
