@@ -4,6 +4,8 @@ Debugger is a web application made using the lightweight Flask framework and the
 
 Begin the setup by cloning the repository onto your machine.
 
+Ensure you have Python, Python3 and pip, pip3 installed as a prerequisite.
+
 To set everything up, these things need to be done.
 1. Install the required Python and Python3 libraries
 2. Install a Grafana instance
@@ -67,3 +69,6 @@ Open up a terminal in the repository and type in the following command to load a
 user@user_computer:~$ python load_records.py traces/scenarioFileName.pcap
 ```
 This loads the trace contained in the file mentioned into a database in MySQL. The name of the database is the same as the file name (without the pcap extension) the database is loaded from.
+
+
+#### Next, move onto the Setup guide to see how you can start the web application.
