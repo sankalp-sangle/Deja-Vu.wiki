@@ -27,11 +27,15 @@ Depending on your operating system, instructions for installing Grafana may vary
 Grafana opens up an instance on port 3000. Type localhost:3000 in your web browser to access Grafana. The default login credentials are "admin" for both the username and password. Once you've logged in, you can change the credentials if you so wish.
 
 ### 3. Install a MySQL instance
-Install MySQL on your machine following the steps on this [link (for Ubuntu)](https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/). If you have a different distribution, google the appropriate steps to install MySQL.
-Login as root into MySQL (following steps outlined in link).
-Create a new user as shown in the picture below taken from the link.
-![](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/createUser.png)
-Make a note of the username (the portion before @) and the password (the portion following "IDENTIFIED BY").
+Install MySQL on your machine with the following steps: 
+```console
+user@user_computer:~$ sudo apt update
+user@user_computer:~$ sudo apt install mysql-server
+```
+
+Login as root into MySQL with `$ sudo mysql`.
+Create a new user and grant all privileges to that user by following steps outlined [here](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql).
+
 
 ### 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
 
