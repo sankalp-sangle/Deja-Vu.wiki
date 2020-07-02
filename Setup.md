@@ -35,6 +35,7 @@ user@user_computer:~$ sudo apt install mysql-server
 
 Login as root into MySQL with `$ sudo mysql`.
 Create a new user and grant all privileges to that user by following steps outlined [here](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql).
+Make a note of the MySQL username and password you have set while creating the new user.
 
 
 ### 4. Add credentials of Grafana and MySQL to config.py file to link Debugger with them
