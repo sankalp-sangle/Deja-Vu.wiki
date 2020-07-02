@@ -71,4 +71,4 @@ user@user_computer:~$ python load_records.py traces/scenarioFileName.pcap
 This loads the trace contained in the file mentioned into a database in MySQL. The name of the database is the same as the file name (without the pcap extension) the database is loaded from.
 
 
-#### Next, move onto the Setup guide to see how you can start the web application.
+### Next, move onto the User guide to see how you can start the web application.
