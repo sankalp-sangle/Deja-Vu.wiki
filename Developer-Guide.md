@@ -11,6 +11,8 @@ The major components of Debugger are mentioned in the diagram above. Let's talk 
 4. Grafana - Grafana is a visualisation software whose running instance takes in a JSON string configuration for generating a dashboard that pulls data from MySQL instance and plots it. This dashboard can be viewed over a browser.
 5. MySQL server instance - Running instance of MySQL that stores the trace data in the form of tables.
 
+The above software architecture is containerised into 3 docker containers. One is the Grafana container, one is the MySQL container, and the final container is the Flask application itself.
+
 ### Communication between our backend (app.py, preprocess.py) and Grafana
 * Grafana has exposed an HTTP API for communicating with it [here](https://grafana.com/docs/grafana/latest/http_api/). Our backend communicates with Grafana using these HTTP endpoints to specify dashboards. 
 * Every dashboard is specified using a JSON string describing each aspect of the dashboard like panels, time windows, colours of graphs, the specific query to be sent to MySQL so as to retrieve the data and plot it. More details about this are given [here](https://grafana.com/docs/grafana/latest/http_api/dashboard/).
