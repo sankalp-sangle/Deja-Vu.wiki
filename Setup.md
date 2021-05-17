@@ -15,11 +15,9 @@ docker compose up
 
 NOTE - This step will take about 5 minutes to build all images and run the containers. You can consider the setup to be up and ready when you see the following message on screen.
 
+![Ready Message](https://github.com/sankalp-sangle/FlaskDebugger/blob/master/img/ReadyMessage.png)
 
-
-Head over to [localhost:5000](localhost:5000) on a browser to visit the application!
-
-![Message](https://drive.google.com/file/d/1smQ3TDDfyjdFZm_hK5Eu3d3n20ZBgsUu/view?usp=sharing)
+Head over to [localhost:5000](http://localhost:5000) on a browser to visit the application!
 
 Steps to shut down the application:
 
