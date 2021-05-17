@@ -25,5 +25,7 @@ Head over to [localhost:5000](http://localhost:5000) on a browser to visit the a
 docker compose down  # Do this in a different terminal window from the one used for the docker compose up command
 ```
 
+## Change scenarios
+
 We have 10 different scenarios available in the traces directory. By default, we load the microburst_incast_heavyhitter2 scenario. To load a different scenario, go into the docker_compose.yaml file and change the name of the scenario in the command tag.
 
