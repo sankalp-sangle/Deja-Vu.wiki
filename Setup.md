@@ -27,5 +27,5 @@ docker compose down  # Do this in a different terminal window from the one used 
 
 ## Changing scenarios
 
-We have 10 different scenarios available in the traces directory. By default, we load the microburst_incast_heavyhitter2 scenario. To load a different scenario, go into the docker_compose.yaml file and change the name of the scenario in the command tag.
+We have 10 different scenarios available in the traces directory. By default, we load the microburst_incast_heavyhitter5 scenario. To load a different scenario, go into the docker_compose.yaml file and change the name of the scenario in the command tag.
 
